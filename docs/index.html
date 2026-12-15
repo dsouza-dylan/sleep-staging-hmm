@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Two Ways to Read a Night of Sleep</title>
+  <meta name="description" content="Sleep studies are scored by hand, 30 seconds at a time. We asked whether a computer could learn the job without being shown how.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Two Ways to Read a Night of Sleep">
+  <meta property="og:description" content="Sleep studies are scored by hand, 30 seconds at a time. We asked whether a computer could learn the job without being shown how.">
+  <meta property="og:url" content="https://dylandsouza.com/sleep-staging-hmm/">
+  <meta property="og:image" content="https://dylandsouza.com/sleep-staging-hmm/og.jpg">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>window.SLEEP_THEME = {"expert": "#161616", "sup": "#2a6fd0", "unsup": "#e06a24", "wrong": "#d63a3a", "stages": ["#d99a1e", "#7fb0de", "#3d78c4", "#4a3aa8", "#cf4a82"], "tints": ["#fbf5e6", "#f2f6fb", "#edf2fa", "#ecebf7", "#faeef4"], "bg": "#f5f3fb", "divMid": "#f2f3f6", "divNeg": "#7ea6de", "divPos": "#e8958c", "seq0": "#f3f5f9", "seq1": "#8fb2e2", "seq2": "#1f4f99", "eeg": "#161616", "eog": "#b8781c", "dim": "#a3a7b0", "ink": "#161616", "strong": "#000", "onFill": "#fff", "faintText": "#b9bcc4", "fpText": "#161616", "stem": "#cfd3da", "grid": "#ecebe6", "rule": "#e3e2dc", "glow": "#2a6fd0", "glowOpacity": 0.14, "head": "#161616", "good": "#1d7a3e", "bad": "#c0392b", "heroLine": "#241b5c", "heroWidth": 1.2, "heroBars": true, "labelFont": "'Figtree', system-ui, sans-serif", "plain": true, "guide": true};</script>
+</head>
+<body class="j1g">
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <h1>Two Ways to Read a Night of Sleep</h1>
+      <p class="dek">Sleep studies are scored by hand, 30 seconds at a time. We asked whether a computer could learn the job without being shown how.</p>
+      <p class="byline">Dylan Dsouza, Moniriddh Bunyay, Shunyi Du, Jaden Goelkel and Brian Jing</p>
+    </div>
+    <figure class="hero-chart">
+      <svg class="hero-hypnogram" id="hero-hypnogram" aria-hidden="true"></svg>
+      <p class="hero-key"><span style="--c:#d99a1e">Awake</span><span style="--c:#cf4a82">REM</span><span style="--c:#7fb0de">N1</span><span style="--c:#3d78c4">N2</span><span style="--c:#4a3aa8">N3</span></p>
+      <p class="hero-cap">A real night from the study, scored by a sleep technician.</p>
+    </figure>
+    <a class="down" href="#score">Meet the five stages &darr;</a>
+  </div>
+</header>
+
+
+<main>
+
+  <section class="prose" id="score">
+    <p>A sleep technician gives every 30-second page of a night one of five labels: awake (<b>W</b>), three depths of ordinary sleep (<b>N1</b>, <b>N2</b> and <b>N3</b>), or <b>REM</b>, when most dreaming happens.</p>
+    <p>Here is a real page of each, from a public collection of 153 nights. Brain waves are on top, eye movements below.</p>
+  </section>
+
+  <section class="figure" aria-labelledby="quiz-title">
+    <div class="quiz">
+      <div class="quiz-head">
+        <h3 id="quiz-title">W Awake</h3>
+        <span class="quiz-score" id="quiz-score"></span>
+      </div>
+      <svg class="trace" id="quiz-trace" role="img" aria-label="30 seconds of brain waves and eye movements"></svg>
+      <div class="quiz-buttons" id="quiz-buttons" role="group" aria-label="Pick a stage"></div>
+      <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+      <div class="quiz-nav"><button class="btn" id="quiz-next" hidden>Next page →</button></div>
+    </div>
+  </section>
+
+  <section class="prose after-guide">
+    <p>The differences can be subtle, and even experts disagree. In one large study, scorers matched the majority about 83 percent of the time.</p>
+  </section>
+
+  <section class="story" id="night" aria-label="One night, scrolled page by page">
+    <div class="story-graphic" id="story-graphic">
+      <div class="story-inner">
+        <div class="story-top">
+          <div class="clock"><span id="story-clock">0:00</span><small>into the night</small></div>
+          <div class="now"><span class="now-stage" id="story-stage">W</span><small id="story-name">wake</small></div>
+        </div>
+        <svg class="story-hyp" id="story-hyp" role="img" aria-label="The night's stages, drawn as you scroll"></svg>
+        <div class="story-trace">
+          <p class="story-trace-label" id="story-trace-label"></p>
+          <svg id="story-trace" aria-hidden="true"></svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="story-steps">
+      <div class="step" data-from="0" data-to="79">
+        <div class="step-card">
+          <h3>Falling asleep</h3>
+          <p>It was subject 00&rsquo;s first night in the study. Half an hour <b class="s-W">awake</b>, a few minutes of <b class="s-N1">N1</b>, the lightest sleep, then on into <b class="s-N2">N2</b>.</p>
+        </div>
+      </div>
+      <div class="step" data-from="79" data-to="232">
+        <div class="step-card">
+          <h3>Forty minutes in</h3>
+          <p>Deep sleep, <b class="s-N3">N3</b>. The brain waves slow down and grow big enough to spot by eye.</p>
+        </div>
+      </div>
+      <div class="step" data-from="232" data-to="841">
+        <div class="step-card">
+          <h3>Two hours in</h3>
+          <p>The first <b class="s-REM">REM</b>: the brain looks almost awake, but the eyes move rapidly. From here the cycle repeats about every 75 minutes until morning.</p>
+        </div>
+      </div>
+      <div class="step" data-from="841" data-to="841" data-mode="grammar">
+        <div class="step-card">
+          <h3>A pattern</h3>
+          <p>Read as a sequence, the night follows rules. Deep sleep is followed by more deep sleep 80 percent of the time and almost never leads straight into REM. A hidden Markov model is built to learn rules like these.</p>
+        </div>
+      </div>
+      <div class="step" data-from="841" data-to="841" data-mode="model">
+        <div class="step-card">
+          <h3>The model&rsquo;s reading</h3>
+          <p>In <b class="s-sup">blue</b>, a model trained on other people&rsquo;s nights reads this one for the first time. It scores 0.77 for agreement with the technician, where 1 is perfect and 0 is chance.</p>
+        </div>
+      </div>
+      <div class="step" data-from="841" data-to="841" data-mode="unsup">
+        <div class="step-card">
+          <h3>Without the answers</h3>
+          <p>In <b class="s-unsup">orange</b>, a model that was never shown a single label reads the same night. It finds the rhythm of the night but draws its own lines: it never says N1 or deep sleep, and files 203 of the 220 deep-sleep pages as light sleep. Its agreement is 0.50.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="prose" id="explorer">
+    <h2>With and without the answers</h2>
+    <p>We trained the model twice, once with the technicians&rsquo; labels and once with none, and tested both on people it had never seen. With labels, it agreed with the technicians more closely on 109 of the 153 nights, usually by a small margin. Each dot below is one night: click one to compare the two readings. Red marks show where a model disagrees with the technician.</p>
+  </section>
+  <section class="figure figure-wide">
+    <div class="preview-note" id="preview-note" hidden></div>
+    <div class="night-picker">
+      <svg id="night-map" role="img" aria-label="Every night as a dot, by how well each model agreed with the technician. Click a dot to show that night."></svg>
+      <div class="picker-side">
+        <p class="picker-title" id="night-title"></p>
+        <p class="picker-scores" id="night-scores"></p>
+        <p class="explorer-meta" id="night-meta"></p>
+        <label class="sr-only" for="night-select">Choose a night</label>
+        <select class="sr-only" id="night-select"></select>
+      </div>
+    </div>
+    <div class="tracks" id="tracks"></div>
+  </section>
+
+  <section class="prose" id="found">
+    <h2>Where the lines fall</h2>
+    <p>Across all 153 nights, the unlabeled model told the same story as on the night above. It never used N1, and it filed 95 percent of deep sleep as light sleep. Its groups weren&rsquo;t wrong, just different: they fit the brain-wave data better than the technicians&rsquo; stages did, in every version of the experiment.</p>
+    <p>The five stages come from scoring rules written in 1968. They sit close to where the brain&rsquo;s signal splits on its own, but not on top of it. To read a night the way a technician does, a model still needs the technician&rsquo;s answers.</p>
+    <p class="fine">The model is deliberately simple, and it saw only brain waves and eye movements from 78 healthy sleepers. Dedicated sleep-scoring software does better.</p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Dylan Dsouza &middot; Data from <a href="https://doi.org/10.13026/C2X676">Sleep-EDF</a> (PhysioNet, ODC-By 1.0)</p>
+</footer>
+
+<div class="tooltip" id="tooltip" role="status" hidden></div>
+
+<script src="app.js"></script>
+<script src="data/site.js"></script>
+<script src="data/clips.js"></script>
+<script>App.start();</script>
+</body>
+</html>
