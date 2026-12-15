@@ -507,4 +507,12 @@ main > section.prose.after-guide{padding-top:0.4rem}
 .picker-scores{font:500 0.98rem/1.4 var(--sans);margin:0 0 0.2rem}
 .picker-side .explorer-meta{margin:0;font-size:0.88rem}
 @media (max-width:720px){.night-picker{grid-template-columns:1fr;gap:0.4rem;padding:0.8rem 0.8rem 0.6rem 0.2rem}#night-map{height:260px}.picker-side{padding-left:0.8rem}}
+/* phones: pinned chart on top, cards pass underneath it */
+@media (max-width: 900px) {
+  .story-graphic { height: auto; z-index: 3; box-shadow: 0 10px 14px -12px rgba(36,27,92,0.25); }
+  .story-inner { padding: 1rem 1.25rem 0.9rem; }
+  .story-steps { margin-top: 0; padding-top: 8svh; }
+  .step, .step:first-child { min-height: 48vh; min-height: 48svh; }
+  .step:last-child { min-height: 46vh; min-height: 46svh; }
+}
 

@@ -617,11 +617,13 @@ const App = (() => {
       if (!g) return;
       // Phones: cards sit below the chart, so a step starts as its card enters and finishes before it rises over the chart
       const vh = window.innerHeight, phone = window.innerWidth <= 900;
-      const mark = vh * (phone ? 0.9 : 0.6);
+      // Phones: the chart stays pinned on top and cards slide up underneath it
+      const chartBottom = phone ? graphic.getBoundingClientRect().bottom : 0;
+      const mark = vh * (phone ? 0.76 : 0.6);
       let active = 0;
       steps.forEach((s, k) => { if (s.getBoundingClientRect().top < mark) active = k; });
       const s = steps[active], r = s.getBoundingClientRect();
-      const f = Math.min(1, Math.max(0, (mark - r.top) / (phone ? vh * 0.38 : r.height * 0.8)));
+      const f = Math.min(1, Math.max(0, (mark - r.top) / (phone ? Math.max(80, mark - chartBottom - 16) : r.height * 0.8)));
       const from = +s.dataset.from, to = +s.dataset.to;
       steps.forEach((t, k) => t.classList.toggle("is-active", k === active));
       update(Math.round(from + f * (to - from)), s.dataset.mode || null);
